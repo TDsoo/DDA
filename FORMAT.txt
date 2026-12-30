@@ -1,0 +1,25 @@
+NUMERIC-ONLY INSTANCE FORMAT
+
+Whitespace separates numerical values; no header or section labels are present.
+
+Line 1: I L R (numbers of users, channels and candidate rate levels).
+Line 2: R strictly increasing positive rate values.
+Next I lines: user index, positive objective weight, minimum total rate.
+User indices run from 1 through I. Minimum rates are zero in this package;
+the executable rejects nonzero minimum requirements.
+Next I lines: L maximum-rate indices per user, in user-major order.
+Entry k means rates 1 through k are supported for that user/channel;
+zero means no supported rate. These entries are indices, not rate values.
+
+Rates and minimum requirements use the same rate unit. Objective weights
+multiply rates. Every problem numerical value is retained from the study data.
+Reference optimal objectives are not needed by the executable.
+
+Each supplied instance has 100 channels and nine candidate rates.
+instances.tsv lists ID, easy/hard panel, user count and paired-base ID.
+Names follow easy_u20_001.txt or hard_u20_001.txt: u20 means 20 users,
+and 001 is the instance number. Easy and hard files with the same user
+count and instance number form a pair.
+These identify original versus increased channel variation, not guaranteed
+algorithmic difficulty. File names supply instance IDs; IDs are not embedded
+in the numeric files.

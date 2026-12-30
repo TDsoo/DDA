@@ -1,0 +1,11 @@
+Copyright (c) 2026 Tao Deng
+
+The 800 instance files in instances/ and the index instances.tsv are licensed
+under Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Attribution: Tao Deng, Dual descent for channel allocation instance data.
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+When sharing or adapting the data, credit Tao Deng, include the licence link,
+and indicate changes, in accordance with the licence terms.
